@@ -2,9 +2,9 @@
 [Notionlink]: https://www.notion.so/SQL-83905f05315a4177bb05079116176483 "Go google"
 
 
-* 자동연결
+* 
 ```
 
-* 외부링크: <http://example.com/>
-* 이메일링크: <address@example.com>
+* 이메일링크1: <sdsvrk@gmail.com>
+* 이메일링크2: <sds1zznag@naver.com>
 ```
