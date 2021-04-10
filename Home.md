@@ -4,6 +4,6 @@
 # 알고리즘 정리
 ##  Programers, 백준 단계별 풀이, 인프런 문제 풀이에 대하여 정리
 
-* 이메일링크1: <sdsvrk@gmail.com>
-* 이메일링크2: <sds1zznag@naver.com>
+* 이메일1: <sdsvrk@gmail.com>
+* 이메일2: <sds1zznag@naver.com>
 ```
